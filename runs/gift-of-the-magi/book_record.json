@@ -9,13 +9,15 @@
     "Jim": "Jim",
     "Mme. Sofronie": "Bà Sofronie",
     "King Solomon": "Vua Solomon",
-    "queen of Sheba": "Nữ hoàng xứ Sheba"
+    "queen of Sheba": "Nữ hoàng xứ Sheba",
+    "the Babe in the manger": "Hài Nhi trong máng cỏ"
   },
   "terms": {
     "the magi": "Ba Vua",
     "pier glass": "gương soi hẹp",
     "platinum fob chain": "dây đồng hồ bạch kim",
-    "tortoise shell": "đồi mồi nguyên chất"
+    "tortoise shell": "đồi mồi nguyên chất",
+    "Broadway": "phố Broadway"
   },
   "pronoun_pairs": [
     {
@@ -72,6 +74,12 @@
         "Her Majesty"
       ],
       "notes": "Biblical queen referenced for jewels and gifts."
+    },
+    {
+      "source": "the Babe in the manger",
+      "target": "Hài Nhi trong máng cỏ",
+      "also_referred_to_as": [],
+      "notes": ""
     }
   ],
   "term_entries": [
@@ -110,6 +118,13 @@
       "variants": [
         "đồi mồi"
       ]
+    },
+    {
+      "source": "Broadway",
+      "target": "phố Broadway",
+      "match": "word",
+      "case_sensitive": false,
+      "variants": []
     }
   ],
   "pronouns": [
