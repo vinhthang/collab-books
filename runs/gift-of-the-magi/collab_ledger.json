@@ -28,6 +28,21 @@
       "verdict": "PASS",
       "merge_sha": "21a213c6a5417725fc0197dcbe6e476f5b414136",
       "glossary_sha": "a224c55811a4c215eaadb5c8ddf095f372b2bce6c8967ba00e940828b3d3e4e6"
+    },
+    "ch02": {
+      "chapter": "ch02",
+      "issue_number": 2,
+      "selected_pr": 2,
+      "rejected_prs": [],
+      "translator_login": "admin",
+      "reviewer_logins": [
+        "review-vinhthang-dev"
+      ],
+      "reviewer_score": 4.5,
+      "score_of_record": 4.5,
+      "verdict": "PASS",
+      "merge_sha": "a3fd8ed40f990043a51fa1dd23f3eb317c319dc5",
+      "glossary_sha": "a224c55811a4c215eaadb5c8ddf095f372b2bce6c8967ba00e940828b3d3e4e6"
     }
   },
   "released_tag": null

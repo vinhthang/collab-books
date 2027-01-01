@@ -17,7 +17,8 @@
     "pier glass": "gương soi hẹp",
     "platinum fob chain": "dây đồng hồ bạch kim",
     "tortoise shell": "đồi mồi nguyên chất",
-    "Broadway": "phố Broadway"
+    "Broadway": "phố Broadway",
+    "Coney Island": "Coney Island"
   },
   "pronoun_pairs": [
     {
@@ -122,6 +123,13 @@
     {
       "source": "Broadway",
       "target": "phố Broadway",
+      "match": "word",
+      "case_sensitive": false,
+      "variants": []
+    },
+    {
+      "source": "Coney Island",
+      "target": "Coney Island",
       "match": "word",
       "case_sensitive": false,
       "variants": []
