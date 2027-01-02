@@ -1,0 +1,19 @@
+{
+  "book_slug": "aesop-two-fables",
+  "chapters": {
+    "ch01": {
+      "chapter": "ch01",
+      "issue_number": 0,
+      "selected_pr": 1,
+      "rejected_prs": [],
+      "translator_login": "autopilot",
+      "reviewer_logins": [],
+      "reviewer_score": 4.5,
+      "score_of_record": 4.5,
+      "verdict": "PASS",
+      "merge_sha": "1e8842bbf2f7d989e1852bbad4d1a8327c89e00e",
+      "glossary_sha": "298d8a519cc71ca69d374a6fa9d447065ea0abaf059f0367278ed7d0f8be979d"
+    }
+  },
+  "released_tag": null
+}

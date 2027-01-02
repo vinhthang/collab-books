@@ -1,0 +1,20 @@
+{
+  "book_slug": "aesop-two-fables",
+  "seed_status": "seeded",
+  "seed_error": null,
+  "glossary_sha": "298d8a519cc71ca69d374a6fa9d447065ea0abaf059f0367278ed7d0f8be979d",
+  "chapters": [
+    {
+      "chapter": "ch01",
+      "chapter_num": 1,
+      "title": "Chapter 1",
+      "status": "done"
+    },
+    {
+      "chapter": "ch02",
+      "chapter_num": 2,
+      "title": "Chapter 2",
+      "status": "open"
+    }
+  ]
+}
