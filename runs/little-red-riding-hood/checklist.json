@@ -1,0 +1,14 @@
+{
+  "book_slug": "little-red-riding-hood",
+  "seed_status": "seeded",
+  "seed_error": null,
+  "glossary_sha": "19b797ddb5f98b07e15ab45a4a4373cab0e351816a38e80c6d1a60a3e9c7a476",
+  "chapters": [
+    {
+      "chapter": "ch01",
+      "chapter_num": 1,
+      "title": "Little Red-Cap",
+      "status": "done"
+    }
+  ]
+}

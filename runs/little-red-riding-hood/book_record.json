@@ -1,0 +1,61 @@
+{
+  "title": "Little Red Riding Hood",
+  "author": "Brothers Grimm",
+  "source_lang": "en",
+  "target_lang": "vi",
+  "genre": "fairy-tale",
+  "characters": {
+    "Little Red-Cap": "Cô Bé Mũ Đỏ",
+    "grandmother": "bà ngoại",
+    "huntsman": "bác thợ săn"
+  },
+  "terms": {
+    "oak-trees": "cây sồi",
+    "nut-trees": "rặng hạt dẻ",
+    "stone trough": "máng đá lớn"
+  },
+  "pronoun_pairs": [],
+  "names": [
+    {
+      "source": "Little Red-Cap",
+      "target": "Cô Bé Mũ Đỏ",
+      "also_referred_to_as": [],
+      "notes": ""
+    },
+    {
+      "source": "grandmother",
+      "target": "bà ngoại",
+      "also_referred_to_as": [],
+      "notes": ""
+    },
+    {
+      "source": "huntsman",
+      "target": "bác thợ săn",
+      "also_referred_to_as": [],
+      "notes": ""
+    }
+  ],
+  "term_entries": [
+    {
+      "source": "oak-trees",
+      "target": "cây sồi",
+      "match": "word",
+      "case_sensitive": false,
+      "variants": []
+    },
+    {
+      "source": "nut-trees",
+      "target": "rặng hạt dẻ",
+      "match": "word",
+      "case_sensitive": false,
+      "variants": []
+    },
+    {
+      "source": "stone trough",
+      "target": "máng đá lớn",
+      "match": "word",
+      "case_sensitive": false,
+      "variants": []
+    }
+  ]
+}

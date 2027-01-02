@@ -1,0 +1,19 @@
+{
+  "book_slug": "little-red-riding-hood",
+  "chapters": {
+    "ch01": {
+      "chapter": "ch01",
+      "issue_number": 0,
+      "selected_pr": 1,
+      "rejected_prs": [],
+      "translator_login": "autopilot",
+      "reviewer_logins": [],
+      "reviewer_score": 4.5,
+      "score_of_record": 4.5,
+      "verdict": "PASS",
+      "merge_sha": "a62014d69cc3c1a0ed6317cbc1525ca6a2959f6e",
+      "glossary_sha": "19b797ddb5f98b07e15ab45a4a4373cab0e351816a38e80c6d1a60a3e9c7a476"
+    }
+  },
+  "released_tag": null
+}
