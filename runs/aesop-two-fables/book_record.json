@@ -4,7 +4,24 @@
   "source_lang": "en",
   "target_lang": "vi",
   "genre": "fable",
-  "characters": {},
+  "characters": {
+    "Hare": "Thỏ",
+    "Tortoise": "Rùa"
+  },
   "terms": {},
-  "pronoun_pairs": []
+  "pronoun_pairs": [],
+  "names": [
+    {
+      "source": "Hare",
+      "target": "Thỏ",
+      "also_referred_to_as": [],
+      "notes": ""
+    },
+    {
+      "source": "Tortoise",
+      "target": "Rùa",
+      "also_referred_to_as": [],
+      "notes": ""
+    }
+  ]
 }
